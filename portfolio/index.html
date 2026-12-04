@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>시공실적 | 자연건축</title>
+  <!-- @include head.html -->
+</head>
+<body class="page-sub page-portfolio">
+
+<!-- @include header.html -->
+
+<main id="container">
+  <section class="sub-visual">
+    <div class="sub-visual__bg" style="background-image:url(/images/portfolio/5817.webp)"></div>
+    <div class="sub-visual__txt">
+      <p class="sub-visual__en">PORTFOLIO</p>
+      <h2 class="sub-visual__tit">시공실적</h2>
+    </div>
+  </section>
+
+  <section class="work sub-con">
+    <div class="inner">
+      <div class="work__filter" role="tablist" aria-label="공사 분야">
+        <button type="button" role="tab" data-cat="all" class="is-active">전체</button>
+        <button type="button" role="tab" data-cat="steel">철골 · 판넬</button>
+        <button type="button" role="tab" data-cat="residence">주거 · 인테리어</button>
+        <button type="button" role="tab" data-cat="commercial">상업공간</button>
+        <button type="button" role="tab" data-cat="civil">토목 · 철거</button>
+        <button type="button" role="tab" data-cat="floor">방수 · 바닥</button>
+      </div>
+
+      <p class="work__count">총 <strong id="workCount">0</strong>건</p>
+
+      <ul class="work__list" id="workList"></ul>
+
+      <div class="work__more">
+        <button type="button" class="btn btn--line" id="workMore">더보기 +</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 사진 크게보기 -->
+  <div class="viewer" id="viewer" aria-hidden="true">
+    <button type="button" class="viewer__close" aria-label="닫기"></button>
+    <div class="swiper viewer__slider">
+      <div class="swiper-wrapper"></div>
+      <button type="button" class="viewer__prev" aria-label="이전 사진"></button>
+      <button type="button" class="viewer__next" aria-label="다음 사진"></button>
+    </div>
+    <p class="viewer__info"></p>
+  </div>
+</main>
+
+<!-- @include footer.html -->
+
+<script type="module" src="/src/js/pages/portfolio.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>견적문의 | 자연건축</title>
+  <!-- @include head.html -->
+</head>
+<body class="page-sub page-contact">
+
+<!-- @include header.html -->
+
+<main id="container">
+  <section class="sub-visual">
+    <div class="sub-visual__bg" style="background-image:url(/images/portfolio/5795.webp)"></div>
+    <div class="sub-visual__txt">
+      <p class="sub-visual__en">CONTACT</p>
+      <h2 class="sub-visual__tit">견적문의</h2>
+    </div>
+  </section>
+
+  <section class="contact sub-con">
+    <div class="inner">
+      <div class="contact__side" data-reveal>
+        <div class="sec-tit">
+          <span class="sec-tit__en">CONTACT US</span>
+          <h3 class="sec-tit__ko">공사 상담 및<br>견적문의</h3>
+          <p class="sec-tit__desc">현장 확인 후 정확한 견적을 안내해 드립니다.</p>
+        </div>
+        <a href="tel:0313579248" class="contact__tel">
+          <span>전화 상담</span>
+          031-357-9248
+        </a>
+        <dl class="contact__info">
+          <div><dt>E-mail</dt><dd><a href="mailto:hs9248@hanmail.net">hs9248@hanmail.net</a></dd></div>
+          <div><dt>Address</dt><dd>경기도 화성시 마도면 마도로620번길 20 C동</dd></div>
+        </dl>
+      </div>
+
+      <form class="contact__form" id="contactForm" data-reveal novalidate>
+        <div class="form-row">
+          <label for="fName">성함 <i>*</i></label>
+          <input type="text" id="fName" name="name" placeholder="성함을 입력해 주세요" required>
+        </div>
+        <div class="form-row">
+          <label for="fPhone">연락처 <i>*</i></label>
+          <input type="tel" id="fPhone" name="phone" placeholder="010-0000-0000" inputmode="numeric" required>
+        </div>
+        <div class="form-row">
+          <label for="fType">공사 분야</label>
+          <select id="fType" name="type">
+            <option value="">선택해 주세요</option>
+            <option>철골 · 판넬 공사</option>
+            <option>주거 인테리어</option>
+            <option>상업공간 리모델링</option>
+            <option>토목 · 철거 공사</option>
+            <option>방수 · 바닥 공사</option>
+            <option>기타</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="fArea">공사 지역</label>
+          <input type="text" id="fArea" name="area" placeholder="예) 화성시 남양읍">
+        </div>
+        <div class="form-row form-row--full">
+          <label for="fDetail">공사 내용 <i>*</i></label>
+          <textarea id="fDetail" name="detail" rows="7" placeholder="공사 내용, 면적, 희망 일정 등을 적어 주시면 상담이 빨라집니다." required></textarea>
+        </div>
+        <div class="form-row form-row--full form-agree">
+          <input type="checkbox" id="fAgree" required>
+          <label for="fAgree">개인정보 수집 및 이용에 동의합니다. (상담 목적, 상담 완료 후 파기)</label>
+        </div>
+        <p class="form-notice">* 문의하기를 누르면 이메일 앱이 열리고, 작성하신 내용이 자동으로 입력됩니다.</p>
+        <button type="submit" class="btn btn--primary btn--arrow">문의하기</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- @include footer.html -->
+
+<script type="module" src="/src/js/pages/contact.js"></script>
+</body>
+</html>
