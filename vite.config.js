@@ -28,6 +28,8 @@ const pages = {
   business: 'business/index.html',
   portfolio: 'portfolio/index.html',
   contact: 'contact/index.html',
+  faq: 'contact/faq.html',
+  guide: 'guide/index.html',
 };
 
 export default defineConfig({

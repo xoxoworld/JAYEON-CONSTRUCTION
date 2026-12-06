@@ -9,6 +9,7 @@
 // components
 @use 'components/title';
 @use 'components/button';
+@use 'components/loc-map';
 
 // layout
 @use 'layout/header';
@@ -21,3 +22,4 @@
 @use 'pages/business';
 @use 'pages/portfolio';
 @use 'pages/contact';
+@use 'pages/guide';

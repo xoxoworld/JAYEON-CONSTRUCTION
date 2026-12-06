@@ -78,6 +78,73 @@
     </div>
   </section>
 
+  <!-- 숫자로 보는 자연건축 -->
+  <!-- TODO: 업력 · 누적 시공 · 만족도 수치는 임시값 → 대표님 확인 후 data-count 교체 (사업분야 5개만 확정) -->
+  <section class="main-stats">
+    <div class="inner">
+      <div class="main-stats__head" data-reveal>
+        <h3 class="main-stats__tit">자연건축은 <em>현장에서 증명</em>합니다</h3>
+        <p class="main-stats__desc">
+          작은 보수부터 철골 구조물까지, 맡은 현장은 끝까지 책임집니다.<br class="pc-only">
+          쌓아온 시공 경험이 다음 현장의 기준이 됩니다.
+        </p>
+      </div>
+
+      <ul class="main-stats__list">
+        <li class="main-stats__item">
+          <p class="main-stats__label">현장<br>시공 경력</p>
+          <svg class="main-stats__ico" viewBox="0 0 120 100" aria-hidden="true">
+            <!-- 안전모 -->
+            <path class="ln" pathLength="1" d="M26 70 V62 C26 41 41 27 60 27 C79 27 94 41 94 62 V70"/>
+            <path class="ln" pathLength="1" d="M14 70 H106 Q106 78 98 78 H22 Q14 78 14 70 Z"/>
+            <path class="ln" pathLength="1" d="M38 62 C38 50 44 42 52 38 M82 62 C82 50 76 42 68 38"/>
+            <path class="pt" d="M53 28 Q60 23 67 28 V50 H53 Z"/>
+          </svg>
+          <p class="main-stats__num"><span class="js-count" data-count="15">0</span><small>년+</small></p>
+        </li>
+        <li class="main-stats__item">
+          <p class="main-stats__label">누적<br>시공 현장</p>
+          <svg class="main-stats__ico" viewBox="0 0 120 100" aria-hidden="true">
+            <!-- 타워크레인 -->
+            <path class="ln" pathLength="1" d="M40 92 V22 M50 92 V22 M30 92 H60"/>
+            <path class="ln" pathLength="1" d="M40 30 L50 38 L40 46 L50 54 L40 62 L50 70 L40 78 L50 86"/>
+            <path class="ln" pathLength="1" d="M16 22 H108 M45 22 V8 M45 8 L16 22 M45 8 L108 22"/>
+            <rect class="pt" x="16" y="23" width="14" height="9"/>
+            <g class="main-stats__hook">
+              <path class="ln" pathLength="1" d="M90 22 V52"/>
+              <rect class="pt" x="85" y="52" width="10" height="9"/>
+              <path class="ln" pathLength="1" d="M90 61 V65 Q90 70 95 70"/>
+            </g>
+          </svg>
+          <p class="main-stats__num"><span class="js-count" data-count="500">0</span><small>곳+</small></p>
+        </li>
+        <li class="main-stats__item">
+          <p class="main-stats__label">전문<br>시공 분야</p>
+          <svg class="main-stats__ico" viewBox="0 0 120 100" aria-hidden="true">
+            <!-- 공구함 -->
+            <path class="ln" pathLength="1" d="M20 46 H100 V88 H20 Z M20 62 H100"/>
+            <path class="ln" pathLength="1" d="M20 46 L28 36 H92 L100 46"/>
+            <path class="ln" pathLength="1" d="M48 36 V26 H72 V36"/>
+            <rect class="pt" x="53" y="56" width="14" height="12"/>
+          </svg>
+          <p class="main-stats__num"><span class="js-count" data-count="5">0</span><small>개 분야</small></p>
+        </li>
+        <li class="main-stats__item">
+          <p class="main-stats__label">고객<br>재의뢰율</p>
+          <svg class="main-stats__ico" viewBox="0 0 120 100" aria-hidden="true">
+            <!-- 집 + 체크 -->
+            <path class="ln" pathLength="1" d="M18 54 L58 22 L98 54"/>
+            <path class="ln" pathLength="1" d="M28 47 V88 H88 V47"/>
+            <path class="ln" pathLength="1" d="M50 88 V66 H66 V88"/>
+            <circle class="pt" cx="94" cy="28" r="13"/>
+            <path class="ck" pathLength="1" d="M88 28 L92.5 32.5 L100.5 24"/>
+          </svg>
+          <p class="main-stats__num"><span class="js-count" data-count="92">0</span><small>%</small></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- 사업분야 -->
   <section class="main-biz">
     <div class="inner">
@@ -252,13 +319,18 @@
     <div class="inner" data-reveal>
       <p class="main-contact__en">CONTACT US</p>
       <h3 class="main-contact__tit">공사 상담이 필요하신가요?</h3>
-      <a href="tel:0313579248" class="main-contact__tel">031-357-9248</a>
+      <p class="main-contact__desc">현장 확인 후 정확한 견적을 안내해 드립니다.</p>
+      <!-- 연락 수단은 여기 하나로 (아래 오시는 길은 위치만 담당) -->
       <div class="main-contact__btns">
-        <a href="/contact/" class="btn btn--primary btn--arrow">견적문의</a>
-        <a href="/company/location.html" class="btn btn--line-white">오시는 길</a>
+        <a href="tel:0313579248" class="main-contact__tel">
+          <span>전화 상담</span>031-357-9248
+        </a>
+        <a href="/contact/" class="btn btn--primary btn--arrow">온라인 견적문의</a>
       </div>
     </div>
   </section>
+
+  <!-- @include location-map.html -->
 
 </main>
 

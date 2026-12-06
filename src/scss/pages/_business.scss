@@ -1,17 +1,5 @@
 @use '../abstracts' as *;
 
-// 탭 고정
-.biz-tab {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background: $c-white;
-  transition: top 0.4s $ease;
-
-  .header:not(.is-hide) ~ #container & { top: $header-h; }
-  @include tab { .header:not(.is-hide) ~ #container & { top: $header-h-m; } }
-}
-
 .biz {
   &__item {
     display: flex;
