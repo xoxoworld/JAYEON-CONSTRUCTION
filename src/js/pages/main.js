@@ -1,5 +1,5 @@
 import '../common.js';
-import { gsap } from '../modules/smooth.js';
+import { gsap, ScrollTrigger } from '../modules/smooth.js';
 import Swiper from 'swiper';
 import { Autoplay, EffectFade, Navigation } from 'swiper/modules';
 import 'swiper/css';
@@ -69,4 +69,37 @@ gsap.fromTo('.main-contact__bg', { yPercent: -10 }, {
   yPercent: 10,
   ease: 'none',
   scrollTrigger: { trigger: '.main-contact', start: 'top bottom', end: 'bottom top', scrub: true },
+});
+
+
+// ===== 숫자로 보는 자연건축 : 아이콘 그리기 + 숫자 카운트 =====
+const statItems = document.querySelectorAll('.main-stats__item');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+statItems.forEach((item, i) => {
+  const el = item.querySelector('.js-count');
+  const end = Number(el.dataset.count);
+  const num = { v: 0 };
+
+  if (reduceMotion) {
+    item.classList.add('is-play');
+    el.textContent = end.toLocaleString();
+    return;
+  }
+
+  ScrollTrigger.create({
+    trigger: '.main-stats__list',
+    start: 'top 80%',
+    once: true,
+    onEnter: () => {
+      item.classList.add('is-play'); // 아이콘은 CSS 트랜지션
+      gsap.to(num, {
+        v: end,
+        duration: 2,
+        delay: 0.3 + i * 0.15,
+        ease: 'power2.out',
+        onUpdate: () => { el.textContent = Math.round(num.v).toLocaleString(); },
+      });
+    },
+  });
 });

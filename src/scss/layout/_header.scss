@@ -64,8 +64,14 @@
     .logo-white { display: none; }
     .logo-color { display: block; }
   }
-  &.is-open .header__bg { height: 290px; }
+  &.is-open .header__bg { height: 330px; } // 하위메뉴 최대 6개 기준
   &.is-hide { transform: translateY(-100%); }
+
+  // 1280 이하 : 메뉴 5개와 겹치지 않게 여백·전화번호 축소
+  @include pc {
+    &__inner { padding: 0 30px; }
+    &__tel { font-size: 15px; &::before { display: none; } }
+  }
 
   @include tab {
     &__inner { height: $header-h-m; padding: 0 20px; }
@@ -86,7 +92,7 @@
 
   &__item {
     position: relative;
-    width: 170px;
+    width: 150px; // 메뉴 5개 기준
     text-align: center;
   }
 
@@ -129,7 +135,10 @@
   }
   .is-open &__sub { opacity: 1; visibility: visible; transition-delay: 0.1s; }
 
-  @include pc { &__item { width: 140px; } }
+  @include pc {
+    &__item { width: 118px; }
+    &__link { font-size: 16px; }
+  }
   @include tab { display: none; }
 }
 
